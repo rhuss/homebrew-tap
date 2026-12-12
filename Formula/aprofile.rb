@@ -5,20 +5,20 @@
 class Aprofile < Formula
   desc "Side-by-side profiles for coding agents (Claude Code, Codex, OpenCode, pi)"
   homepage "https://github.com/rhuss/aprofile"
-  version "0.1.1"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rhuss/aprofile/releases/download/v0.1.1/aprofile-0.1.1-darwin-amd64.tar.gz"
-      sha256 "5c86bae2fb852ee4895dd110ab6956c472b68c86a299b6730f1227e24a90e8ed"
+      url "https://github.com/rhuss/aprofile/releases/download/v0.2.0/aprofile-0.2.0-darwin-amd64.tar.gz"
+      sha256 "ba7ba78153f170d1852f4596d9a99cbdc45d47f528df97da90a5aff3f4ac0183"
 
       define_method(:install) do
         bin.install "aprofile"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rhuss/aprofile/releases/download/v0.1.1/aprofile-0.1.1-darwin-arm64.tar.gz"
-      sha256 "315759c6c7bca5fdc64d33d5eb565604a113ca937c1e42a95705bef31d5e1062"
+      url "https://github.com/rhuss/aprofile/releases/download/v0.2.0/aprofile-0.2.0-darwin-arm64.tar.gz"
+      sha256 "78da4620146cb8eccd0ce2a2187bb03d4615aae5c23210fa1e8e886477f71fbe"
 
       define_method(:install) do
         bin.install "aprofile"
@@ -28,15 +28,15 @@ class Aprofile < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rhuss/aprofile/releases/download/v0.1.1/aprofile-0.1.1-linux-amd64.tar.gz"
-      sha256 "5b40e9d52610c8a29cfba8e05e321bdcc06139cffebb168f36a0e0fc0bf8af20"
+      url "https://github.com/rhuss/aprofile/releases/download/v0.2.0/aprofile-0.2.0-linux-amd64.tar.gz"
+      sha256 "b0b16e7cf6400ea90e4f305b62a2946f70faed907d4a96c16c6e390cb88c899f"
       define_method(:install) do
         bin.install "aprofile"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rhuss/aprofile/releases/download/v0.1.1/aprofile-0.1.1-linux-arm64.tar.gz"
-      sha256 "4ff6e9e2b2e89d19cfb05131179f39d535446e209b7fa75ec16b32cb90ba4223"
+      url "https://github.com/rhuss/aprofile/releases/download/v0.2.0/aprofile-0.2.0-linux-arm64.tar.gz"
+      sha256 "346c28116eecbe11251f0a6c38ae11946d9da6eedfef6a3b5d3860a0ab4dc390"
       define_method(:install) do
         bin.install "aprofile"
       end
